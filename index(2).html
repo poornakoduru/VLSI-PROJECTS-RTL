@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koduru Purna — Hardware / RTL Engineer</title>
+<style>
+:root{--bg:#0b0b0d;--card:#111114;--white:#f4f3ee;--muted:#8d8d95;--line:#28282d;--lime:#d9ff55;--blue:#7c8cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.shell{width:min(1240px,calc(100% - 40px));margin:auto}
+header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;width:100%}
+.mark{font-size:18px;font-weight:900;letter-spacing:-1px}.mark em{color:var(--lime);font-style:normal}.navlinks{display:flex;gap:28px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}.navlinks a:hover{color:var(--white)}
+.hero{padding:70px 0 95px;border-bottom:1px solid var(--line)}.hero-top{display:flex;justify-content:space-between;gap:30px;align-items:end}.eyebrow{font-size:11px;color:var(--lime);font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(70px,12vw,166px);line-height:.78;letter-spacing:-.09em;margin:28px 0 35px;font-weight:900;max-width:1100px}.outline{color:transparent;-webkit-text-stroke:1px #777}
+.hero-bottom{display:grid;grid-template-columns:1fr 300px;gap:60px}.hero-copy{font-size:20px;line-height:1.45;color:#c7c7cb;max-width:720px}.hero-note{border-left:1px solid var(--line);padding-left:20px;color:var(--muted);font-size:12px;line-height:1.8}
+.marquee{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;color:#686870;font-size:11px;letter-spacing:.18em}.marquee span{margin-right:45px}.marquee b{color:var(--lime)}
+section{padding:95px 0;border-bottom:1px solid var(--line)}.section-grid{display:grid;grid-template-columns:230px 1fr;gap:60px}.label{font-size:11px;color:var(--muted);letter-spacing:.15em;text-transform:uppercase}.label b{display:block;color:var(--lime);margin-bottom:8px}
+.intro{font-size:34px;line-height:1.15;letter-spacing:-.045em;max-width:850px;margin:0 0 45px}.intro span{color:#77777e}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stat{padding:25px 18px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font-size:30px;display:block;color:var(--lime)}.stat small{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.skill{background:var(--card);padding:30px;min-height:180px}.skill .n{color:var(--lime);font-size:11px}.skill h3{font-size:22px;margin:40px 0 10px}.skill p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.projects{display:grid;grid-template-columns:1.35fr .85fr;gap:14px}.project{min-height:470px;padding:32px;position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line)}.project:first-child{background:linear-gradient(145deg,#151518,#0f1012)}
+.project .number{font-size:10px;color:var(--lime);letter-spacing:.15em}.project h3{font-size:48px;line-height:.95;letter-spacing:-.06em;max-width:600px;margin:80px 0 15px}.project p{color:var(--muted);font-size:14px;line-height:1.7;max-width:580px}.project-art{position:absolute;right:-40px;bottom:-50px;width:260px;height:260px;border:1px solid #303036;transform:rotate(22deg)}.project-art:before{content:"";position:absolute;inset:35px;border:1px solid #303036}.project-art:after{content:"";position:absolute;inset:80px;background:var(--lime)}
+.project:nth-child(2){min-height:470px;background:#16171a}.project:nth-child(2) h3{font-size:38px}.chips{position:absolute;bottom:28px;left:32px;display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #34343a;border-radius:100px;padding:7px 10px;color:#a8a8af;font-size:10px}
+.edu{display:grid;grid-template-columns:130px 1fr auto;padding:26px 0;border-top:1px solid var(--line);align-items:start}.edu:last-child{border-bottom:1px solid var(--line)}.year{color:var(--lime);font-size:11px;font-weight:bold}.edu h3{margin:0 0 5px;font-size:18px}.edu p{margin:0;color:var(--muted);font-size:12px}.score{font-size:12px;color:#ccc}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact h2{font-size:70px;line-height:.9;letter-spacing:-.07em;margin:0}.contact h2 span{color:var(--lime)}.contact-box{border:1px solid var(--line);padding:25px}.contact-box a,.contact-box div{display:block;padding:18px 0;border-bottom:1px solid var(--line);font-size:13px}.contact-box a:hover{color:var(--lime)}.contact-box small{color:var(--muted)}
+footer{padding:35px 0 50px;color:#66666d;font-size:10px;display:flex;justify-content:space-between}
+@media(max-width:850px){.hero-bottom,.section-grid,.contact{grid-template-columns:1fr}.section-grid{gap:25px}.projects{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat{border-bottom:1px solid var(--line)}.skills{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:550px){.shell{width:min(100% - 24px,1240px)}h1{font-size:68px}.hero{padding-top:50px}.hero-top{display:block}.hero-bottom{gap:30px}.intro{font-size:27px}.project h3{font-size:37px!important}.edu{grid-template-columns:80px 1fr}.score{display:none}.contact h2{font-size:55px}footer{display:block}footer span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><div class="nav"><a class="mark" href="#">PURNA<em>.</em></a><nav class="navlinks"><a href="#profile">Profile</a><a href="#skills">Stack</a><a href="#work">Work</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<section class="hero">
+<div class="hero-top"><div class="eyebrow">01 — Engineer in progress</div><div class="eyebrow">VLSI / RTL / HARDWARE</div></div>
+<h1>KODURU<br><span class="outline">PURNA</span></h1>
+<div class="hero-bottom"><p class="hero-copy">Aspiring RTL Design Engineer with a practical foundation in <b>Verilog HDL, digital logic, EDA simulation and PCB design.</b> Currently pursuing B.Tech in VLSI Design Technology.</p><div class="hero-note">Based in Tenali, Andhra Pradesh, India.<br>Expected graduation: 2027.<br><br>Looking for entry-level RTL Design / VLSI opportunities.</div></div>
+</section>
+
+<div class="marquee"><span><b>VERILOG</b> · RTL DESIGN · DIGITAL LOGIC · EDA · PCB · KICAD · C · PYTHON ·</span><span><b>VERILOG</b> · RTL DESIGN · DIGITAL LOGIC · EDA · PCB · KICAD · C · PYTHON ·</span></div>
+
+<section id="profile"><div class="section-grid"><div class="label"><b>02</b> Profile</div><div><p class="intro">I like understanding how a system works <span>from logic and RTL down to the physical board.</span></p><div class="stats"><div class="stat"><strong>2027</strong><small>B.Tech</small></div><div class="stat"><strong>8-bit</strong><small>ALU Project</small></div><div class="stat"><strong>2-Layer</strong><small>PCB Layout</small></div><div class="stat"><strong>93%</strong><small>SSC Score</small></div></div></div></div></section>
+
+<section id="skills"><div class="section-grid"><div class="label"><b>03</b> Stack</div><div><div class="skills">
+<div class="skill"><div class="n">01 / HDL</div><h3>RTL + Verilog</h3><p>Verilog HDL, RTL Design, Digital Logic Design, hardware description modeling and testbench development.</p></div>
+<div class="skill"><div class="n">02 / HARDWARE</div><h3>PCB + Circuits</h3><p>Schematic Capture, PCB Design, circuit analysis, microcontrollers and CMOS VLSI fundamentals.</p></div>
+<div class="skill"><div class="n">03 / TOOLS</div><h3>EDA + Workflow</h3><p>KiCAD, ModelSim / Icarus Verilog, Git and VS Code.</p></div>
+<div class="skill"><div class="n">04 / CODE</div><h3>C + Python</h3><p>C, Python and Data Structures basics supporting an engineering-oriented problem-solving workflow.</p></div>
+</div></div></div></section>
+
+<section id="work"><div class="section-grid"><div class="label"><b>04</b> Selected work</div><div><div class="projects">
+<article class="project"><div class="number">PROJECT 01 / RTL DESIGN</div><h3>8-BIT<br>ALU</h3><p>Designed and simulated an 8-bit ALU in Verilog supporting ADD, SUB, MUL and bitwise logic operations. Built testbenches and inspected timing waveforms using EDA simulation tools.</p><div class="project-art"></div><div class="chips"><span class="chip">VERILOG</span><span class="chip">RTL</span><span class="chip">TESTBENCH</span><span class="chip">EDA</span></div></article>
+<article class="project"><div class="number">PROJECT 02 / PCB</div><h3>POWER<br>MANAGEMENT<br>UNIT</h3><p>Created schematic diagrams and a double-layer PCB layout in KiCAD. Performed DRC and generated manufacturing-ready Gerber files.</p><div class="chips"><span class="chip">KICAD</span><span class="chip">PCB</span><span class="chip">DRC</span><span class="chip">GERBER</span></div></article>
+</div></div></div></section>
+
+<section id="education"><div class="section-grid"><div class="label"><b>05</b> Education</div><div>
+<div class="edu"><div class="year">2023–27</div><div><h3>B.Tech in VLSI Design Technology</h3><p>NRI Institute of Technology · Pursuing</p></div><div class="score">—</div></div>
+<div class="edu"><div class="year">2023</div><div><h3>Higher Secondary · 12th Standard</h3><p>NRI Junior College</p></div><div class="score">78%</div></div>
+<div class="edu"><div class="year">2021</div><div><h3>Secondary School Certificate · 10th</h3><p>Nehru Niketan High School</p></div><div class="score">93%</div></div>
+</div></div></section>
+
+<section id="contact"><div class="contact"><div><div class="eyebrow">06 — Contact</div><h2>LET'S<br>BUILD <span>BETTER.</span></h2></div><div class="contact-box"><small>AVAILABLE FOR ENTRY-LEVEL OPPORTUNITIES</small><a href="mailto:poornakoduru@gmail.com">poornakoduru@gmail.com ↗</a><a href="tel:+919347426154">+91 9347426154 ↗</a><div>Tenali, Andhra Pradesh, India</div><small>Certifications: PCB Design · Verilog HDL & RTL Design Fundamentals</small></div></div></section>
+</main>
+<footer><span>© 2026 KODURU PURNA</span><span>RTL DESIGN / VLSI ENGINEERING</span></footer>
+</div>
+</body>
+</html>
